@@ -1,8 +1,8 @@
 This is a list of things that are required in order for the bot to run. Overtime I plan to minimize this list, but for now it's what I've got to do in case I set it up in a different environment.
 
-* Ideally the bot is the only process running (at least with python) on the user. This keeps security high, and confusion among the systems running low. As of now I use witchcraft to make things run consistently.
+* ~~Ideally the bot is the only process running (at least with python) on the user. This keeps security high, and confusion among the systems running low. As of now I use witchcraft to make things run consistently.~~ As long as no screen named lmb is made, this shouldn't be an issue, but I'd still advise making your own user because it's a good thing to do.
 
-* The username should be lmb right now. Eventually this may expand to command line arguments with .sh scripts so we don't confuse the home directory locations and such.
+* The linux username should be lmb right now. Eventually this may expand to command line arguments with .sh scripts so we don't confuse the home directory locations and such.
 
 * Cronjobs will be needed for checking if the lmb process is running. It'll restart the bot process every hour by executing a script, and every minute it'll run another script to check if it's running which'll execute 
 
