@@ -4,7 +4,7 @@ This is a list of things that are required in order for the bot to run. Overtime
 
 * ~~The linux username should be lmb right now. Eventually this may expand to command line arguments with .sh scripts so we don't confuse the home directory locations and such.~~ Not really sure on why I wrote this. Shouldn't be an issue since directories are all relative.
 
-* Cronjobs will be needed for checking if the lmb process is running. It'll restart the bot process every hour by executing a script, and every minute it'll run another script to check if it's running which'll execute 
+* Cronjobs will be needed for checking if the lmb process is running. It'll restart the bot process every hour by executing a script, and every minute it'll run another script to check if it's running which'll execute. Eventually I would like to make the bot a service and see if that provides any functionality. 
 
 * ~~The http location of the log will be in /home/lmb/logs/ history/*.txt or log.txt. This'll make the webserver setup properly. See below point.~~ See apache setup guide.
 
