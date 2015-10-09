@@ -1,4 +1,6 @@
-This is a list of things that are required in order for the bot to run. Overtime I plan to minimize this list, but for now it's what I've got to do in case I set it up in a different environment.
+This is a list of things that may or may not be issues. I'm not terribly experienced so they may not at all be issues but they are here just incase.
+
+Current things:
 
 * Cronjobs will be needed for checking if the lmb process is running. It'll restart the bot process every hour by executing a script, and every minute it'll run another script to check if it's running which'll execute. Eventually I would like to make the bot a service and see if that provides any functionality. 
 
