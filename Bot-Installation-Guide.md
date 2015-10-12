@@ -13,4 +13,4 @@
 
 ### Steps: ###
 1. a=
-1. 
+1. chown the home directory (rewrite this line obv)
