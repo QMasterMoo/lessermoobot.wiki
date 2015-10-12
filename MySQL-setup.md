@@ -16,7 +16,9 @@ This creates the username for accessing the database, you can use the root/admin
 `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password123>';`
 
 This grants all the privileges for the table. I don't think there is anything malicious possible with this since it's only for the specific database.
-`GRANT ALL PRIVILEGES ON  \`lmb\_<database name>\` . * TO  '<username>'@'localhost' WITH GRANT OPTION ;` 
+
+FIX THE `
+`GRANT ALL PRIVILEGES ON  `lmb\_<database name>` . * TO  '<username>'@'localhost' WITH GRANT OPTION ;` 
 
 ***
 
