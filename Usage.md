@@ -6,3 +6,6 @@ Parameters in <> are neccessary and ones in [] are optional
 * **!nextgame <username>** - will add the username to the list
 * **!nextgame remove <username>** - will remove the username from the list
 * **!nextgame clear** - clears the list (which puts in the word EMPTY into the list for clarity
+* **!quote** - sends a random quote to the chat!
+* **!quote get <id>** - returns a specified quote
+* **!quote add <quote text here>** - adds a quote
