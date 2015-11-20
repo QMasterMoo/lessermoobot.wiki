@@ -9,3 +9,5 @@ Parameters in <> are neccessary and ones in [] are optional
 * **!quote** - sends a random quote to the chat!
 * **!quote get <id>** - returns a specified quote
 * **!quote add <quote text here>** - adds a quote
+* **!quote remove <key> <id>** - Removes the quote from the database. The <key> is the key to confirm deletion and is yes_im_sure by default. It can be changed by editing commandmanager.py
+* **!highlight** - Creates a timestamped vod automatically. Inserts into the log and is accessed by saying '!history <channel>_highlights'
